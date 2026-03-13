@@ -1,0 +1,10 @@
+streamlit
+pandas
+fpdf
+streamlit-drawable-canvas
+pillow
+matplotlib
+openpyxl
+xlsxwriter
+qrcode
+segno
